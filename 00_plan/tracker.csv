@@ -8,7 +8,7 @@ day,phase,phase_name,topic,dataset,learn_status,post_status,publish_date,medium_
 6,1,Foundations and mental model,The four contexts,e-commerce,done,ready,,,"add Medium link after publishing"
 7,1,Foundations and mental model,Eager vs lazy in one picture,e-commerce,done,ready,,,"add Medium link after publishing"
 8,1,Foundations and mental model,pandas habits to unlearn: a cheat sheet,e-commerce,done,ready,,,"add Medium link after publishing"
-9,2,Expressions,What an expression really is,e-commerce,done,ready,,,"add Day 6 link; add Medium link after publishing"
+9,2,Expressions,What an expression really is,e-commerce,done,published,,https://python.plainenglish.io/day-9-what-a-polars-expression-really-is-7be8d94afa67,
 10,2,Expressions,"Selecting columns by name, regex and dtype",e-commerce,done,ready,,,"add Medium link after publishing"
 11,2,Expressions,Column selectors,e-commerce,done,ready,,,"add Medium link after publishing"
 12,2,Expressions,"Arithmetic, comparison and boolean logic",e-commerce,done,ready,,,"add Medium link after publishing"
@@ -17,21 +17,21 @@ day,phase,phase_name,topic,dataset,learn_status,post_status,publish_date,medium_
 15,2,Expressions,Naming outputs,e-commerce,done,ready,,,"add Medium link after publishing"
 16,2,Expressions,"Type casting in Polars: strict vs non-strict",e-commerce,done,ready,,,"add Medium link after publishing"
 17,2,Expressions,"Nulls: fill, drop, detect",e-commerce,done,ready,,,"add Medium link after publishing"
-18,2,Expressions,Filtering inside aggregations,e-commerce,done,ready,,,"add Medium link after publishing"
+18,2,Expressions,Filtering inside aggregations,e-commerce,done,published,,https://medium.com/python-in-plain-english/day-18-polars-filtering-inside-aggregations-within-group-by-84c1adfa34b8,
 19,2,Expressions,Sorting and top-k,e-commerce,done,ready,,,"add Medium link after publishing"
 20,2,Expressions,Uniques and duplicates,e-commerce,done,ready,,,"run notebooks/ copy before commit; add Medium link"
-21,2,Expressions,Reusable expression functions,e-commerce,review,draft,,,"run notebook, fill TODOs"
+21,2,Expressions,Reusable expression functions,e-commerce,done,ready,,,"add Medium link after publishing"
 22,2,Expressions,Why `map_elements` is the last resort,e-commerce,review,draft,,,"run notebook, fill TODOs"
-23,3,Data types in depth,The type system at a glance,e-commerce,not started,not started,,,
-24,3,Data types in depth,String cleaning,e-commerce,not started,not started,,,
-25,3,Data types in depth,Regex extraction and parsing,e-commerce,not started,not started,,,
-26,3,Data types in depth,"Dates, datetimes and time zones",e-commerce,not started,not started,,,
-27,3,Data types in depth,Durations and date arithmetic,e-commerce,not started,not started,,,
-28,3,Data types in depth,Categorical vs Enum,e-commerce,not started,not started,,,
-29,3,Data types in depth,List columns,e-commerce,not started,not started,,,
-30,3,Data types in depth,Struct columns,e-commerce,not started,not started,,,
-31,3,Data types in depth,Array and Decimal (money done right),e-commerce,not started,not started,,,
-32,3,Data types in depth,Null vs NaN and other type gotchas,e-commerce,not started,not started,,,
+23,3,Data types in depth,The type system at a glance,e-commerce,review,draft,,,"run notebook, fill TODOs"
+24,3,Data types in depth,String cleaning,e-commerce,review,draft,,,"run notebook, fill TODOs"
+25,3,Data types in depth,Regex extraction and parsing,e-commerce,review,draft,,,"run notebook, fill TODOs"
+26,3,Data types in depth,"Dates, datetimes and time zones",e-commerce,review,draft,,,"run notebook, fill TODOs"
+27,3,Data types in depth,Durations and date arithmetic,e-commerce,review,draft,,,"run notebook, fill TODOs"
+28,3,Data types in depth,Categorical vs Enum,e-commerce,review,draft,,,"run notebook, fill TODOs"
+29,3,Data types in depth,List columns,e-commerce,review,draft,,,"run notebook, fill TODOs"
+30,3,Data types in depth,Struct columns,e-commerce,review,draft,,,"run notebook, fill TODOs"
+31,3,Data types in depth,Array and Decimal (money done right),e-commerce,review,draft,,,"run notebook, fill TODOs"
+32,3,Data types in depth,Null vs NaN and other type gotchas,e-commerce,review,draft,,,"run notebook, fill TODOs"
 33,4,"Aggregation, windows and reshaping",group_by fundamentals,e-commerce,not started,not started,,,
 34,4,"Aggregation, windows and reshaping",Rich expressions inside agg,e-commerce,not started,not started,,,"include arg_max/get as one-pass alternative to sort_by().first() (pandas idxmax analogy, from Day 19)"
 35,4,"Aggregation, windows and reshaping",Group order and determinism,e-commerce,not started,not started,,,
