@@ -19,7 +19,7 @@ day,phase,phase_name,topic,dataset,learn_status,post_status,publish_date,medium_
 17,2,Expressions,"Nulls: fill, drop, detect",e-commerce,done,ready,,,"add Medium link after publishing"
 18,2,Expressions,Filtering inside aggregations,e-commerce,done,ready,,,"add Medium link after publishing"
 19,2,Expressions,Sorting and top-k,e-commerce,done,ready,,,"add Medium link after publishing"
-20,2,Expressions,Uniques and duplicates,e-commerce,review,draft,,,"run notebook, fill TODOs"
+20,2,Expressions,Uniques and duplicates,e-commerce,done,ready,,,"run notebooks/ copy before commit; add Medium link"
 21,2,Expressions,Reusable expression functions,e-commerce,review,draft,,,"run notebook, fill TODOs"
 22,2,Expressions,Why `map_elements` is the last resort,e-commerce,review,draft,,,"run notebook, fill TODOs"
 23,3,Data types in depth,The type system at a glance,e-commerce,not started,not started,,,

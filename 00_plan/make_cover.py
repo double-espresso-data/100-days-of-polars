@@ -203,9 +203,9 @@ COVERS = {
     20: dict(
         phase=2,
         title=["Uniques and duplicates"],
-        points=["Check a key before you trust it",
-                "customer_id is not the customer",
-                "Keep the latest row, deliberately",
+        points=["1,603 rows share a review_id",
+                "99,441 customer ids, 96,096 people",
+                "keep picks the row, maintain_order the order",
                 "Default keep=\"any\" is not stable"],
         apis=[".n_unique()", ".is_duplicated()", ".unique(keep=)", ".value_counts()"],
     ),
