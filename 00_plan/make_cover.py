@@ -221,11 +221,11 @@ COVERS = {
     22: dict(
         phase=2,
         title=["Why map_elements", "is the last resort"],
-        points=["Python per value: no cores, no optimizer",
-                "3 tasks, native vs map_elements",
+        points=["Same answer, up to 92x slower",
                 "Polars warns you, for free",
-                "A 5-step ladder before you reach for it"],
-        apis=[".map_elements()", ".map_batches()", "str.normalize"],
+                "is_elementwise: who may split the column",
+                "Wrong flag: 112,650 rows changed"],
+        apis=[".map_elements()", ".map_batches()", "is_elementwise", "str.normalize"],
     ),
     23: dict(
         phase=3,
