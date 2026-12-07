@@ -9,6 +9,7 @@
 - **Arc:** foundations → expressions → types → aggregation → joins → lazy engine → IO at scale → performance → production → migration and extending.
 - **Post template:** the problem (a real data engineering pain), the Polars way, a pandas/SQL comparison where it helps, one gotcha, a 3-line takeaway, and a teaser for tomorrow.
 - **Running dataset:** two, switched at the lazy phase. Days 1–54 use a multi-table e-commerce orders set (orders, order items, customers, products, payments; for example the public Olist dataset), so joins and star schemas feel real. Days 55–100 switch to NYC taxi trips (tens of millions of rows in Parquet) to show what lazy execution, pushdowns and streaming do at scale.
+- **Polars version:** Days 1–20 were written and run on 2.0.0. From Phase 3 on, the repo is locked to the latest 2.x (2.2 as of December 2026); each notebook prints the version it ran on. Version-specific behaviour in posts is labelled "since 2.x".
 
 ## Phase map
 
@@ -75,7 +76,7 @@ Phases 1–5 build fluency with the API; phases 6–10 move to the engine, scale
 | 29 | List columns | `list.*`, `list.eval` |
 | 30 | Struct columns | `struct.field`, `unnest` |
 | 31 | Array and Decimal (money done right) | `pl.Array`, `pl.Decimal` |
-| 32 | Null vs NaN and other type gotchas | `is_nan`, `fill_nan` |
+| 32 | Null vs NaN and other type gotchas | `is_nan`, `fill_nan`, `truncdiv` (2.1) |
 
 ### Phase 4 — Aggregation, windows and reshaping (Days 33–44)
 
@@ -103,7 +104,7 @@ Phases 1–5 build fluency with the API; phases 6–10 move to the engine, scale
 | 47 | Keys, suffixes, coalesce and validate | `coalesce=`, `validate=` |
 | 48 | Cross joins and when they help | `how="cross"` |
 | 49 | Point-in-time joins | `join_asof` |
-| 50 | Range and inequality joins | `join_where` |
+| 50 | Range and inequality joins | `join_where` (incl. `how="full"`, 2.1) |
 | 51 | Concatenation: vertical, horizontal, diagonal | `pl.concat(how=)` |
 | 52 | Join performance on lazy frames | lazy joins, `explain` |
 | 53 | Upserts | `update` |
@@ -120,25 +121,25 @@ Phases 1–5 build fluency with the API; phases 6–10 move to the engine, scale
 | 59 | Slice pushdown, common subplan elimination and friends | `head`, CSE |
 | 60 | Collecting many queries at once | `collect_all`, `collect_async` |
 | 61 | Schema resolution and lazy pitfalls | `collect_schema` |
-| 62 | The streaming engine: larger-than-memory data | `collect(engine="streaming")` |
+| 62 | The streaming engine: larger-than-memory data, out-of-core group-by and joins | `collect(engine="streaming")`, `POLARS_OOC_MEMORY_BUDGET_MB` (2.1 group-by, 2.2 joins) |
 | 63 | Profiling a query | `profile` |
 | 64 | Caching and reusing lazy frames | `cache` |
 | 65 | Lazy vs eager: a decision guide | — |
-| 66 | SQL on Polars | `pl.sql`, `SQLContext` |
+| 66 | SQL on Polars | `pl.sql`, `SQLContext` (2.2: macros, query parameters, `CREATE VIEW`, `PIVOT`; possible bonus post) |
 
 ### Phase 7 — IO at scale (Days 67–76)
 
 | Day | Topic | Key APIs |
 | --- | --- | --- |
-| 67 | Parquet deep dive: row groups, statistics, compression | `write_parquet` options |
+| 67 | Parquet deep dive: row groups, statistics, compression | `write_parquet` options, encryption (2.1, unstable) |
 | 68 | Scanning hive-partitioned data | `scan_parquet(hive_partitioning=)` |
 | 69 | Writing partitioned datasets | partitioned `sink_parquet` / `write_parquet` |
 | 70 | Streaming writes | `sink_parquet`, `sink_csv`, `sink_ndjson` |
 | 71 | Cloud storage: S3, GCS, Azure | `storage_options`, credential providers |
 | 72 | CSV and NDJSON at scale | `schema_overrides`, `infer_schema_length` |
-| 73 | Delta Lake | `scan_delta`, `write_delta` |
-| 74 | Apache Iceberg | `scan_iceberg` |
-| 75 | Databases | `read_database`, `read_database_uri`, `write_database` |
+| 73 | Delta Lake | `scan_delta`, `write_delta` (native Parquet sink, 2.2) |
+| 74 | Apache Iceberg | `scan_iceberg`, `SQLContext.register_catalog` (2.1), Iceberg SQL (2.2) |
+| 75 | Databases | `scan_database` (2.2), `read_database`, `read_database_uri`, `write_database` |
 | 76 | Interop: Arrow, DuckDB, pandas, NumPy, Excel | `to_arrow`, `from_pandas`, `read_excel` |
 
 ### Phase 8 — Performance and internals (Days 77–86)
@@ -176,7 +177,7 @@ Phases 1–5 build fluency with the API; phases 6–10 move to the engine, scale
 | 95 | pandas → Polars migration playbook | side-by-side recipes |
 | 96 | PySpark → Polars: when one machine wins | — |
 | 97 | Custom namespaces | `register_expr_namespace` |
-| 98 | Expression plugins in Rust | `pyo3-polars` |
+| 98 | Expression plugins in Rust | `pyo3-polars` (`&[Column]` signatures, 2.2) |
 | 99 | Capstone: an end-to-end pipeline | everything |
 | 100 | Retrospective and what's next | — |
 
