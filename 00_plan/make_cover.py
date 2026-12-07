@@ -230,11 +230,11 @@ COVERS = {
     23: dict(
         phase=3,
         title=["The type system", "at a glance"],
-        points=["A schema: ordered name to dtype",
-                "Numeric, text, time, nested, and more",
+        points=["4,354 zip codes lost a leading zero",
                 "Class vs instance: pl.Datetime",
-                "Zip codes that lost their leading zero"],
-        apis=[".schema", ".collect_schema()", "schema_overrides", "dtype.is_nested()"],
+                "schema= is all or nothing",
+                "ignore_errors: 112,650 ids turned null"],
+        apis=[".schema", "schema_overrides", "null_values", "infer_schema_length"],
     ),
     24: dict(
         phase=3,

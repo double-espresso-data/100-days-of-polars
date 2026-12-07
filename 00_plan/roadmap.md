@@ -136,7 +136,7 @@ Phases 1–5 build fluency with the API; phases 6–10 move to the engine, scale
 | 69 | Writing partitioned datasets | partitioned `sink_parquet` / `write_parquet` |
 | 70 | Streaming writes | `sink_parquet`, `sink_csv`, `sink_ndjson` |
 | 71 | Cloud storage: S3, GCS, Azure | `storage_options`, credential providers |
-| 72 | CSV and NDJSON at scale | `schema_overrides`, `infer_schema_length` |
+| 72 | CSV and NDJSON at scale | `schema_overrides`, `infer_schema_length`, `null_values`, `ignore_errors` |
 | 73 | Delta Lake | `scan_delta`, `write_delta` (native Parquet sink, 2.2) |
 | 74 | Apache Iceberg | `scan_iceberg`, `SQLContext.register_catalog` (2.1), Iceberg SQL (2.2) |
 | 75 | Databases | `scan_database` (2.2), `read_database`, `read_database_uri`, `write_database` |

@@ -22,7 +22,7 @@ day,phase,phase_name,topic,dataset,learn_status,post_status,publish_date,medium_
 20,2,Expressions,Uniques and duplicates,e-commerce,done,ready,,,"run notebooks/ copy before commit; add Medium link"
 21,2,Expressions,Reusable expression functions,e-commerce,done,ready,,,"add Medium link after publishing"
 22,2,Expressions,Why `map_elements` is the last resort,e-commerce,done,ready,,,"add Medium link after publishing"
-23,3,Data types in depth,The type system at a glance,e-commerce,review,draft,,,"run notebook, fill TODOs"
+23,3,Data types in depth,The type system at a glance,e-commerce,done,ready,,,"released (ran on 2.2.0); add Medium link after publishing"
 24,3,Data types in depth,String cleaning,e-commerce,review,draft,,,"run notebook, fill TODOs"
 25,3,Data types in depth,Regex extraction and parsing,e-commerce,review,draft,,,"run notebook, fill TODOs"
 26,3,Data types in depth,"Dates, datetimes and time zones",e-commerce,review,draft,,,"run notebook, fill TODOs"
