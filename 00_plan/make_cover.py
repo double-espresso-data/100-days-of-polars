@@ -239,11 +239,11 @@ COVERS = {
     24: dict(
         phase=3,
         title=["String cleaning"],
-        points=["A reusable cleaning chain",
-                "Strip accents without Python",
-                "replace vs replace_all, regex vs literal",
-                "strip_chars strips a set, not a prefix"],
-        apis=["str.strip_chars", "str.normalize", "str.replace_all", "str.zfill"],
+        points=["8,011 city spellings down to 5,967",
+                "NFKD + \\p{M}: accents stripped natively",
+                "replace: first match, regex by default",
+                "strip_chars: a set, from both ends"],
+        apis=["str.strip_chars", "str.normalize", "str.replace_all", "str.strip_prefix"],
     ),
     25: dict(
         phase=3,
