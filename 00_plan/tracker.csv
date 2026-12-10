@@ -24,7 +24,7 @@ day,phase,phase_name,topic,dataset,learn_status,post_status,publish_date,medium_
 22,2,Expressions,Why `map_elements` is the last resort,e-commerce,done,ready,,,"add Medium link after publishing"
 23,3,Data types in depth,The type system at a glance,e-commerce,done,ready,,,"released (ran on 2.2.0); add Medium link after publishing"
 24,3,Data types in depth,String cleaning,e-commerce,done,ready,,,"released (ran on 2.2.0); add Medium link after publishing"
-25,3,Data types in depth,Regex extraction and parsing,e-commerce,review,draft,,,"run notebook, fill TODOs"
+25,3,Data types in depth,Regex extraction and parsing,e-commerce,done,ready,,,"released (ran on 2.2.0); add Medium link after publishing"
 26,3,Data types in depth,"Dates, datetimes and time zones",e-commerce,review,draft,,,"run notebook, fill TODOs"
 27,3,Data types in depth,Durations and date arithmetic,e-commerce,review,draft,,,"run notebook, fill TODOs"
 28,3,Data types in depth,Categorical vs Enum,e-commerce,review,draft,,,"run notebook, fill TODOs"

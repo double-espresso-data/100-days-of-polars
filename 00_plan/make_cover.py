@@ -248,10 +248,10 @@ COVERS = {
     25: dict(
         phase=3,
         title=["Regex extraction", "and parsing"],
-        points=["Keyword flags on 99k reviews",
+        points=["2,067 say não recebi: 1.4 stars",
+                "13,366 delivery mentions, one pass",
                 "extract, extract_all, extract_groups",
-                "split to a List, split_exact to a Struct",
-                "No look-around: what to do instead"],
+                "No look-around in Polars regex"],
         apis=["str.contains", "str.contains_any", "str.extract", "str.split"],
     ),
     26: dict(
