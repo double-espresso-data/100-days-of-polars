@@ -257,10 +257,10 @@ COVERS = {
     26: dict(
         phase=3,
         title=["Dates, datetimes", "and time zones"],
-        points=["Parse with an explicit format",
-                "replace_time_zone vs convert_time_zone",
-                "Brazil's DST: times that never existed",
-                "non_existent= and ambiguous="],
+        points=["13 orders in an hour that happened twice",
+                "0 in the hour that never existed",
+                "replace labels, convert keeps the instant",
+                "ISO 8601 and str.to_datetime"],
         apis=["str.to_datetime", "dt.replace_time_zone", "dt.convert_time_zone"],
     ),
     27: dict(
