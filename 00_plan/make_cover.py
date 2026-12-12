@@ -266,11 +266,11 @@ COVERS = {
     27: dict(
         phase=3,
         title=["Durations and", "date arithmetic"],
-        points=["Datetime minus Datetime = Duration",
-                "Late orders and the midnight trap",
+        points=["7,827 or 6,535 late: the midnight trap",
                 "Plus one month is not plus 30 days",
-                "Monthly and weekly buckets"],
-        apis=["dt.total_days", "dt.offset_by", "dt.truncate", "pl.duration"],
+                "truncate goes down, weeks start Monday",
+                "date_ranges: one list of days per row"],
+        apis=["dt.total_days", "dt.offset_by", "dt.truncate", "pl.date_ranges"],
     ),
     28: dict(
         phase=3,

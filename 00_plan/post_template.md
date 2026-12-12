@@ -2,6 +2,8 @@
 
 ![Day NNN cover](../assets/day_NNN/cover.png)
 
+New to the series? [Day 0](https://medium.com/double-espresso-data/day-0-100-days-of-polars-the-plan-fcfcb1032755) has the plan and an index of every post.
+
 *100 Days of Polars · Phase N: <phase name>*
 
 ## The problem
