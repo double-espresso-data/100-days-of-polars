@@ -284,11 +284,11 @@ COVERS = {
     29: dict(
         phase=3,
         title=["List columns"],
-        points=["One row per order, items inside",
-                "Per-row answers without exploding",
-                "list.eval with pl.element()",
-                "list.get raises out of bounds"],
-        apis=["list.len", "list.n_unique", "list.eval", "list.get"],
+        points=["1,278 orders from more than one seller",
+                "list.eval: 4 ms vs 3,438 ms in Python",
+                "Inside the list, per row, per column",
+                "get, first, head and null_on_oob"],
+        apis=["list.len", "list.eval", "list.get", "list.join"],
     ),
     30: dict(
         phase=3,
