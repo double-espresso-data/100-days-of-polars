@@ -151,7 +151,7 @@ Phases 1–5 build fluency with the API; phases 6–10 move to the engine, scale
 | 79 | Sorted flags and fast paths | `set_sorted` |
 | 80 | Choosing dtypes to cut memory | `shrink_dtype`, downcasting |
 | 81 | Staying out of Python: vectorise everything | expressions vs UDFs |
-| 82 | Fast strings and categoricals | `Categorical`, string tricks |
+| 82 | Fast strings and categoricals | `Categorical`, `.cat` namespace (`cat.to`, `pl.Categories`), string tricks |
 | 83 | Benchmarking properly | methodology, warm-up, timing |
 | 84 | Benchmark: Polars vs pandas vs DuckDB vs Spark | NYC taxi trips |
 | 85 | The GPU engine: when it helps | `collect(engine="gpu")` |

@@ -275,11 +275,11 @@ COVERS = {
     28: dict(
         phase=3,
         title=["Categorical vs Enum"],
-        points=["Enum: fixed categories, your order",
-                "Unknown values rejected at the cast",
-                "Categorical: discovered from the data",
-                "Integer codes instead of strings"],
-        apis=["pl.Enum", "pl.Categorical", ".to_physical()"],
+        points=["97 KB as Enum, 388 KB as Categorical",
+                "Enum: your list is the sort order",
+                "Categorical compares alphabetically",
+                "Unknown values rejected at the cast"],
+        apis=["pl.Enum", "pl.Categorical", ".cat.to()", ".to_physical()"],
     ),
     29: dict(
         phase=3,
