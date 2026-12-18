@@ -302,11 +302,11 @@ COVERS = {
     31: dict(
         phase=3,
         title=["Array and Decimal:", "money done right"],
-        points=["Array: fixed size, shape in the dtype",
-                "0.1 + 0.2 and why floats drift",
-                "Read money as Decimal(12, 2)",
-                "Reconcile payments to the cent"],
-        apis=["pl.Array", "arr.get", "pl.Decimal", "schema_overrides"],
+        points=["19,737 float mismatches vs 576 Decimal",
+                "Array: 772 KB vs List 1,030 KB",
+                "shape (2, 3), size 2",
+                "Decimal 99.33 is stored as 9933"],
+        apis=["pl.Array", "arr.get", "pl.Decimal", "reinterpret"],
     ),
     32: dict(
         phase=3,
