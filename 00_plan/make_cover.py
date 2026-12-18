@@ -293,10 +293,10 @@ COVERS = {
     30: dict(
         phase=3,
         title=["Struct columns"],
-        points=["A row inside a row",
+        points=["1,000,163 rows, 718,463 distinct points",
                 "Build, read a field, unnest",
-                "Many columns as one value",
-                "Structs you already met"],
+                "39 zip prefixes with 2+ city names",
+                "Unnest into a taken name: DuplicateError"],
         apis=["pl.struct", "struct.field", ".unnest()", "struct.with_fields"],
     ),
     31: dict(

@@ -21,6 +21,9 @@ learning/
 posts/
 medium/
 
+# --- Personal master reference (kept local) ---
+handbook/
+
 # --- Python / uv ---
 .venv/
 __pycache__/
