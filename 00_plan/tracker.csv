@@ -31,19 +31,19 @@ day,phase,phase_name,topic,dataset,learn_status,post_status,publish_date,medium_
 29,3,Data types in depth,List columns,e-commerce,done,ready,,,"released (ran on 2.2.0); add Medium link after publishing"
 30,3,Data types in depth,Struct columns,e-commerce,done,ready,,,"released (ran on 2.2.0); add Medium link after publishing"
 31,3,Data types in depth,Array and Decimal (money done right),e-commerce,done,ready,,,"released (ran on 2.2.0); add Medium link after publishing"
-32,3,Data types in depth,Null vs NaN and other type gotchas,e-commerce,review,draft,,,"run notebook, fill TODOs"
-33,4,"Aggregation, windows and reshaping",group_by fundamentals,e-commerce,not started,not started,,,
-34,4,"Aggregation, windows and reshaping",Rich expressions inside agg,e-commerce,not started,not started,,,"include arg_max/get as one-pass alternative to sort_by().first() (pandas idxmax analogy, from Day 19)"
-35,4,"Aggregation, windows and reshaping",Group order and determinism,e-commerce,not started,not started,,,
-36,4,"Aggregation, windows and reshaping",Window functions,e-commerce,not started,not started,,,
-37,4,"Aggregation, windows and reshaping",Window mapping strategies,e-commerce,not started,not started,,,
-38,4,"Aggregation, windows and reshaping","Running totals, lags and diffs",e-commerce,not started,not started,,,
-39,4,"Aggregation, windows and reshaping",Rolling statistics,e-commerce,not started,not started,,,
-40,4,"Aggregation, windows and reshaping",Time-bucketed aggregation,e-commerce,not started,not started,,,
-41,4,"Aggregation, windows and reshaping",Rolling windows over time,e-commerce,not started,not started,,,
-42,4,"Aggregation, windows and reshaping",Pivot,e-commerce,not started,not started,,,
-43,4,"Aggregation, windows and reshaping",Unpivot and transpose,e-commerce,not started,not started,,,
-44,4,"Aggregation, windows and reshaping",Exploding and imploding nested data,e-commerce,not started,not started,,,
+32,3,Data types in depth,Null vs NaN and other type gotchas,e-commerce,done,ready,,,"released (ran on 2.2.0); add Medium link after publishing"
+33,4,"Aggregation, windows and reshaping",group_by fundamentals,e-commerce,review,draft,,,"run notebook, fill TODOs"
+34,4,"Aggregation, windows and reshaping",Rich expressions inside agg,e-commerce,review,draft,,,"run notebook, fill TODOs; include arg_max/get as one-pass alternative to sort_by().first() (pandas idxmax analogy, from Day 19)"
+35,4,"Aggregation, windows and reshaping",Group order and determinism,e-commerce,review,draft,,,"run notebook, fill TODOs"
+36,4,"Aggregation, windows and reshaping",Window functions,e-commerce,review,draft,,,"run notebook, fill TODOs"
+37,4,"Aggregation, windows and reshaping",Window mapping strategies,e-commerce,review,draft,,,"run notebook, fill TODOs"
+38,4,"Aggregation, windows and reshaping","Running totals, lags and diffs",e-commerce,review,draft,,,"run notebook, fill TODOs"
+39,4,"Aggregation, windows and reshaping",Rolling statistics,e-commerce,review,draft,,,"run notebook, fill TODOs"
+40,4,"Aggregation, windows and reshaping",Time-bucketed aggregation,e-commerce,review,draft,,,"run notebook, fill TODOs"
+41,4,"Aggregation, windows and reshaping",Rolling windows over time,e-commerce,review,draft,,,"run notebook, fill TODOs"
+42,4,"Aggregation, windows and reshaping",Pivot,e-commerce,review,draft,,,"run notebook, fill TODOs"
+43,4,"Aggregation, windows and reshaping",Unpivot and transpose,e-commerce,review,draft,,,"run notebook, fill TODOs"
+44,4,"Aggregation, windows and reshaping",Exploding and imploding nested data,e-commerce,review,draft,,,"run notebook, fill TODOs"
 45,5,Joins and combining,Join fundamentals,e-commerce,not started,not started,,,
 46,5,Joins and combining,Semi and anti joins for filtering,e-commerce,not started,not started,,,
 47,5,Joins and combining,"Keys, suffixes, coalesce and validate",e-commerce,not started,not started,,,
