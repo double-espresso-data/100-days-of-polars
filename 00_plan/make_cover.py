@@ -320,10 +320,10 @@ COVERS = {
     33: dict(
         phase=4,
         title=["group_by", "fundamentals"],
-        points=["One row per key, keys stay columns",
-                "Expressions in agg, keyword names",
-                "having: filter groups like SQL",
-                "Null keys are a group"],
+        points=["112,650 rows to 3,095 sellers",
+                "239 sellers with 100+ items: having",
+                "610 products in the null group",
+                "sum() on strings: an error, not glue"],
         apis=["group_by", "agg", "having", "pl.len"],
     ),
     34: dict(

@@ -32,7 +32,7 @@ day,phase,phase_name,topic,dataset,learn_status,post_status,publish_date,medium_
 30,3,Data types in depth,Struct columns,e-commerce,done,ready,,,"released (ran on 2.2.0); add Medium link after publishing"
 31,3,Data types in depth,Array and Decimal (money done right),e-commerce,done,ready,,,"released (ran on 2.2.0); add Medium link after publishing"
 32,3,Data types in depth,Null vs NaN and other type gotchas,e-commerce,done,ready,,,"released (ran on 2.2.0); add Medium link after publishing"
-33,4,"Aggregation, windows and reshaping",group_by fundamentals,e-commerce,review,draft,,,"run notebook, fill TODOs"
+33,4,"Aggregation, windows and reshaping",group_by fundamentals,e-commerce,done,ready,,,"released (ran on 2.2.0); add Medium link after publishing"
 34,4,"Aggregation, windows and reshaping",Rich expressions inside agg,e-commerce,review,draft,,,"run notebook, fill TODOs; include arg_max/get as one-pass alternative to sort_by().first() (pandas idxmax analogy, from Day 19)"
 35,4,"Aggregation, windows and reshaping",Group order and determinism,e-commerce,review,draft,,,"run notebook, fill TODOs"
 36,4,"Aggregation, windows and reshaping",Window functions,e-commerce,review,draft,,,"run notebook, fill TODOs"
