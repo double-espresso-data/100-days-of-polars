@@ -329,10 +329,10 @@ COVERS = {
     34: dict(
         phase=4,
         title=["Rich expressions", "inside agg"],
-        points=["Conditional sums per group",
+        points=["3,866 voucher orders: filter in agg",
                 "first and last follow row order",
-                "pandas idxmax, four ways",
-                "Ties decide which row wins"],
+                "pandas idxmax, four ways, 3.3 ms",
+                "298 sellers tied for the top price"],
         apis=["arg_max", "get", "max_by", "top_k_by"],
     ),
     35: dict(
