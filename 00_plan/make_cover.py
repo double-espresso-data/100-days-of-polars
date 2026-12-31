@@ -338,9 +338,9 @@ COVERS = {
     35: dict(
         phase=4,
         title=["Group order and", "determinism"],
-        points=["Same query, different order",
-                "maintain_order vs sort",
-                "Rows inside a group keep order",
+        points=["Same query, 3 runs, 3 orders",
+                "maintain_order: first appearance",
+                "Shuffle: 1,686 new first products",
                 "Order-free asserts in tests"],
         apis=["maintain_order", "sort", "assert_frame_equal"],
     ),
